@@ -790,3 +790,33 @@ the coda marks.
 - **Two test players, not one:** an expert autopilot proves the course is completable; a sloppy
   scripted human (slow, loose tolerance) finds what real players will hit. The sloppy one found
   both design bugs. Measure both after every tuning change.
+
+## 2026-12-16: The Roof Came Off (illuminated-manuscript short; commissioned by April)
+- **First vertical narrative short** (84 s, 1080x1920) and the first manuscript look. Source named: French and
+  Italian Gothic illumination of about 1250 to 1340, with psalter margins. Vellum page, flat tempera laid
+  1.6 px off its ink contour (hand colouring never meets the line), contours re-jittered 8 times a second,
+  diapered grounds, buildings as open-fronted boxes, cut-out puppets with their joints left visible.
+- **Gold as a second canvas.** Every shape is drawn to a colour context and a gold-mask context at once
+  (a non-gold fill erases the mask, an ink stroke erases it too), behind one transform wrapper so the two
+  never drift. A slow highlight gradient is then screened onto the mask only: burnished gold that catches
+  a moving light, for one extra composite per frame.
+- **Captions as an object in the world.** They live on the narrator's speech scroll, the spoken word
+  rubricated in red; a snail walks the scroll's top edge as the progress bar. Breaks follow the sentence:
+  phrases end at punctuation, no one-word pages, no row ending on "a" or "the".
+- **Word-keyed cues again, with a repair.** whisper-base word times are loose inside a phrase (long words cut
+  short, "and" glued to the pause before it). Fix: trust the pauses, which are exact, and share out the
+  time between them by spoken length. Cues landed on the word afterwards.
+- **Puppet lessons.** A raised near-side arm covers the face: raise the far arm, or the near arm up and
+  behind the head. A back row on a bench turns six figures into a full hall. Scenes that share a set need
+  one continuous camera move and the same props across the cut, or the cut reads as a glitch.
+- **Truth lessons.** Fact-check before drawing: three of the story's best-known details were later
+  embellishments. Uncertainty can be drawn (nobody recorded how much of the roof came off, so one stretch
+  of it never leaves).
+- **Sound with no synthesised tones.** Modal score through FluidSynth keyed to scene marks, recorded CC0
+  effects, and a mixer that levels each effect against the bed it must be heard over. Transcribing the
+  FINAL mix (not the dry voice) caught effects masking three words.
+- **Process.** Two fresh-eyes reviews of the rendered file found what my own contact sheets did not: a label
+  drawn over the punchline, year labels off by months, effects that could not be found in the mix.
+- Open doors: (a) staging as data, so an episode is a shot list; (b) heads that turn (three-quarter and
+  profile), the rig only faces front; (c) a richer sample library than General MIDI for the band.
+  Retire: one palace set carrying half a film.
